@@ -3,7 +3,7 @@
 const API_URL = 'http://localhost:3000/api';
 
 document.addEventListener('DOMContentLoaded', () => {
-    if (document.location.pathname.includes('login.html')) {
+    if (document.location.pathname.includes('login.html') || document.location.pathname.includes('register.html')) {
         setupLoginPage();
     } else if (document.location.pathname.includes('post.html')) {
         setupPostDetailPage();
